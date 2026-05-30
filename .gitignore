@@ -1,0 +1,17 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Backup artifacts
+backup-postgres.sql
+backup_default.zip
+langfuse-backup/
+
+# Logs
+*.log
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
